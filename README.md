@@ -1,4 +1,4 @@
-<h1 align="center">☕ Coffee Website</h1>
+<h1 align="center">☕ Café</h1>
 
 <p align="center">
   A página inicial de uma cafeteria fictícia, com fundo escuro, animações de entrada e menu para celular.
